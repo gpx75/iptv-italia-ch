@@ -51,15 +51,18 @@ in ingresso; l'uscita usa esattamente il `tvg-id` della playlist. L'associazione
 a una guida SD non modifica la qualità del flusso selezionato.
 
 - TV8 è nel catalogo ma manca nella sorgente osservata: non viene aggiunto un URL inventato.
-- La sorgente chiama `raiscuola.it` **Italiana HD**: nome e ID non concordano,
-  quindi viene segnalato `identity_conflict` ed escluso.
+- La sorgente chiama `raiscuola.it` **Italiana HD**. Il proprietario del progetto
+  ha confermato l'associazione a Rai Scuola: l'alias esplicito `Italiana`
+  mantiene nome Rai Scuola, LCN 57 e guida `RaiScuola.it@SD`. La conferma
+  riguarda l'identità del canale e non modifica i permessi di pubblicazione.
 - LA7 Cinema conserva l'ID storico `LA7d.it` usato dalla guida blue TV; il nome
   e la LCN sono aggiornati. La voce Sky denominata LA7 con ID LA7d non è usata.
 - `VideoItalia.it`/Video Italia è associato a `RadioItaliaTV.it` tramite la
   voce Video Italia TV, `site_id=647`, del catalogo blue TV.
 - `Raisport1.it` viene normalizzato a `RaiSport.it`.
 
-Audit HTTP della sorgente: 189 voci leggibili, 18 canali associati; SHA-256
+Audit HTTP della sorgente: 189 voci leggibili, 19 canali associati
+(17 italiani e 2 RSI, includendo l'alias Rai Scuola confermato); SHA-256
 `c3f0f92c215b17cf17d0a4f8af3c276a44656663dc693b27f2fffea58b45a27f`.
 È presente un URL orfano alla riga 282, ignorato. Questo audit verifica il
 formato e le identità, non autorizza la pubblicazione e non testa la riproduzione.

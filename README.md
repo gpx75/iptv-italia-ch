@@ -36,8 +36,9 @@ non modifica la visibilità del repository e non acquista un piano GitHub.
   dopo il deploy mediante hash SHA-256, XMLTV, diritti e SHA del commit.
 
 Dettagli e anomalie note: [catalogo e fonti LCN](docs/CHANNELS.md).
-I canali mancanti non vengono inventati: attualmente TV8 è assente e la voce
-Rai Scuola/Italiana è discordante. Un URL senza `EXTINF` dopo La5 viene
+I canali mancanti non vengono inventati: attualmente TV8 è assente. La voce
+“Italiana HD” è associata a Rai Scuola su conferma del proprietario del progetto.
+Un URL senza `EXTINF` dopo La5 viene
 segnalato e ignorato; non diventa un secondo canale.
 
 ## Uso locale

@@ -93,16 +93,21 @@ class ProjectTests(unittest.TestCase):
                 self.assertEqual(parse_m3u('#EXTM3U\n#EXTINF:-1,Rai 1\n'+url), [])
 
     def test_conflicting_identity_is_quarantined(self):
-        matches, issues = identify([Entry('Italiana HD', 'raiscuola.it', '', STREAM)], self.catalog)
+        matches, issues = identify([Entry('Rai Sport HD', 'raiscuola.it', '', STREAM)], self.catalog)
         self.assertEqual(matches, [])
         self.assertEqual(issues, [{'channel': 'RaiScuola.it', 'reason': 'identity_conflict'}])
 
     def test_aliases_case_and_unknown_channels(self):
         entries = [Entry('Rai Sport HD', 'Raisport1.it', '', STREAM),
                    Entry('LA7 CINEMA HD 720p', 'la7cinema.it', '', STREAM),
+                   Entry('Italiana HD', 'raiscuola.it', '', STREAM),
                    Entry('Not a catalog channel', '', '', STREAM)]
-        pairs, _ = identify(entries, self.catalog)
-        self.assertEqual([c['id'] for c, _ in pairs], ['LA7d.it', 'RaiSport.it'])
+        pairs, issues = identify(entries, self.catalog)
+        self.assertEqual([c['id'] for c, _ in pairs], ['LA7d.it', 'RaiScuola.it', 'RaiSport.it'])
+        self.assertEqual(issues, [])
+        scuola = pairs[1][0]
+        self.assertEqual((scuola['name'], scuola['lcn'], scuola['epg']['xmltv_id']),
+                         ('Rai Scuola', 57, 'RaiScuola.it@SD'))
 
     def test_known_name_does_not_override_unknown_id(self):
         self.assertEqual(identify([Entry('Rai 1', 'Unknown.it', '', STREAM)], self.catalog)[0], [])

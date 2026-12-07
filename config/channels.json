@@ -264,7 +264,9 @@
     "country": "IT",
     "lcn": 57,
     "category": "Cultura",
-    "aliases": [],
+    "aliases": [
+      "Italiana"
+    ],
     "source_ids": [],
     "epg": {
       "site": "tv.blue.ch",
