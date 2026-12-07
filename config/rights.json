@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "reviewed_on": "2026-12-07",
+  "source": {
+    "status": "pending",
+    "scope": "playlist-derivative",
+    "resources": [
+      "https://iptv-ch.github.io/netplus.mpd"
+    ],
+    "reason": "Nessuna licenza di redistribuzione trovata; avviso di uso domestico privato nella sorgente.",
+    "evidence_url": "https://github.com/iptv-ch/iptv-ch.github.io/blob/master/README.md"
+  },
+  "streams": [],
+  "logos": [],
+  "epg": []
+}

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "Rai1.it",
+    "name": "Rai 1",
+    "country": "IT",
+    "lcn": 1,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#899",
+      "xmltv_id": "Rai1.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Rai2.it",
+    "name": "Rai 2",
+    "country": "IT",
+    "lcn": 2,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#898",
+      "xmltv_id": "Rai2.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Rai3.it",
+    "name": "Rai 3",
+    "country": "IT",
+    "lcn": 3,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#897",
+      "xmltv_id": "Rai3.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Rete4.it",
+    "name": "Rete 4",
+    "country": "IT",
+    "lcn": 4,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#10464",
+      "xmltv_id": "Rete4.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Canale5.it",
+    "name": "Canale 5",
+    "country": "IT",
+    "lcn": 5,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#10354",
+      "xmltv_id": "Canale5.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Italia1.it",
+    "name": "Italia 1",
+    "country": "IT",
+    "lcn": 6,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#10454",
+      "xmltv_id": "Italia1.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "LA7.it",
+    "name": "LA7",
+    "country": "IT",
+    "lcn": 7,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "237",
+      "xmltv_id": "LA7.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "TV8.it",
+    "name": "TV8",
+    "country": "IT",
+    "lcn": 8,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#8195",
+      "xmltv_id": "TV8.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "Nove.it",
+    "name": "Nove",
+    "country": "IT",
+    "lcn": 9,
+    "category": "Generalisti",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "118",
+      "xmltv_id": "Nove.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RSILa1.ch",
+    "name": "RSI LA 1",
+    "country": "CH",
+    "lcn": null,
+    "category": "Svizzera",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "356",
+      "xmltv_id": "RSILa1.ch@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RSILa2.ch",
+    "name": "RSI LA 2",
+    "country": "CH",
+    "lcn": null,
+    "category": "Svizzera",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "357",
+      "xmltv_id": "RSILa2.ch@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "LA7d.it",
+    "name": "LA7 Cinema",
+    "country": "IT",
+    "lcn": 29,
+    "category": "Cinema",
+    "aliases": [],
+    "source_ids": [
+      "la7cinema.it"
+    ],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "239",
+      "xmltv_id": "LA7d.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "La5.it",
+    "name": "La5",
+    "country": "IT",
+    "lcn": 30,
+    "category": "Intrattenimento",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#10466",
+      "xmltv_id": "La5.it@HD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RaiGulp.it",
+    "name": "Rai Gulp",
+    "country": "IT",
+    "lcn": 42,
+    "category": "Bambini e ragazzi",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#6629",
+      "xmltv_id": "RaiGulp.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RaiNews24.it",
+    "name": "Rai News 24",
+    "country": "IT",
+    "lcn": 48,
+    "category": "Informazione",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#895",
+      "xmltv_id": "RaiNews24.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "DMAX.it",
+    "name": "DMAX",
+    "country": "IT",
+    "lcn": 52,
+    "category": "Documentari",
+    "aliases": [
+      "DMAX Italia"
+    ],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "137",
+      "xmltv_id": "DMAX.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RaiStoria.it",
+    "name": "Rai Storia",
+    "country": "IT",
+    "lcn": 54,
+    "category": "Cultura",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#6630",
+      "xmltv_id": "RaiStoria.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RaiScuola.it",
+    "name": "Rai Scuola",
+    "country": "IT",
+    "lcn": 57,
+    "category": "Cultura",
+    "aliases": [],
+    "source_ids": [],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "337",
+      "xmltv_id": "RaiScuola.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RaiSport.it",
+    "name": "Rai Sport",
+    "country": "IT",
+    "lcn": 58,
+    "category": "Sport",
+    "aliases": [
+      "Rai Sport 1"
+    ],
+    "source_ids": [
+      "Raisport1.it"
+    ],
+    "epg": {
+      "site": "guidatv.sky.it",
+      "site_id": "DTH#807",
+      "xmltv_id": "RaiSport.it@SD",
+      "lang": "it"
+    }
+  },
+  {
+    "id": "RadioItaliaTV.it",
+    "name": "Radio Italia TV",
+    "country": "IT",
+    "lcn": 70,
+    "category": "Musica",
+    "aliases": [
+      "Video Italia",
+      "Video Italia TV"
+    ],
+    "source_ids": [
+      "VideoItalia.it"
+    ],
+    "epg": {
+      "site": "tv.blue.ch",
+      "site_id": "647",
+      "xmltv_id": "RadioItaliaTV.it@SD",
+      "lang": "it"
+    }
+  }
+]

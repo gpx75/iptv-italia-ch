@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+public/
+output/
+.epg/
+coverage.xml
+.DS_Store
+
