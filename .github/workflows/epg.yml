@@ -1,0 +1,102 @@
+name: Refresh XMLTV EPG
+on:
+  push:
+    paths:
+      - '.github/workflows/epg.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 0,12 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: xmltv-refresh
+  cancel-in-progress: false
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate XMLTV matching the existing playlist
+        run: |
+          curl -fL --retry 3 https://www.open-epg.com/files/switzerland.xml.gz -o /tmp/guide.xml.gz
+          python3 - <<'PY'
+          import gzip, re, copy
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from collections import Counter
+          from pathlib import Path
+          playlist = Path('playlist.m3u').read_text()
+          ids = list(dict.fromkeys(x for x in re.findall(r'tvg-id="([^"]*)"', playlist) if x))
+          with gzip.open('/tmp/guide.xml.gz') as f:
+              source = ET.parse(f).getroot()
+          assert source.tag == 'tv'
+          channels = {x.get('id'): x for x in source.findall('channel')}
+          lookup = {x.casefold(): x for x in channels}
+          aliases = {
+              'dmax.it':'DMAXItalia.ch','daserste.de':'DasErste.ch',
+              'rtl2.de':'RTLZWEI.ch','pro7.de':'ProSieben.ch',
+              'kabel1.de':'KabelEins.ch','brhdsud.de':'BRFernsehenSud.ch',
+              'wdrhd.de':'WDR.ch','zdfinfohd.de':'ZDFinfo.ch',
+              'phoenix.de':'PhoenixTV.ch','eurosport1.de':'Eurosport1D.ch',
+              'kabeleinsdocu.de':'KabelEinsDoku.ch','7maxx.de':'ProSiebenMAXX.ch',
+              'deluxmusic.de':'DeluxeMusic.ch','anixe.de':'AnixeSerie.ch',
+              'alpha.de':'ARDAlpha.ch','onehd.de':'ARDONE.ch',
+              'canalbde.ch':'CanalBD.ch','telebaern.tv':'TeleBarn.ch',
+              'canalbfr.ch':'CanalBF.ch','lemanbleu.ch':'LemanBleuTelevision.ch',
+              'tcm.fr':'TCMCinema.ch','escales.fr':'Trek.ch',
+              'euronews.fr':'EuronewsF.ch','tv5monde.fr':'TV5MondeFBS.ch',
+              'rhonefmtv.ch':'RhoneTV.ch','canalplusclair.fr':'CANALPlusEnClair.ch',
+              'bbc1.uk':'BBCOne.ch','bbc2.uk':'BBCTwo.ch',
+              'bbc3cbbc.uk':'BBCThreeCBBC.ch','bbcworld.uk':'BBCWorldNews.ch',
+              'itv.uk':'ITV1.ch','skynews.uk':'SkyNewsInternational.ch',
+              'cnn.uk':'CNNInt.ch','aljazeera.com':'AlJazeeraEnglish.ch',
+              'cnbc.uk':'CNBCUK.ch','bloomberg.uk':'BloombergTV.ch',
+              'questtv.com':'Quest.ch','foodnetwork.uk':'FoodNetworkE.ch',
+              'nhkworldjapan.jp':'NHKWorld.ch','rtpi.pt':'RTPInt.ch',
+              'rederecordinternacional.br':'RecordTVInt.ch','tveinternacional.es':'TVEInt.ch',
+              'aragontv.es':'AragonTVInt.ch','canalsur.es':'CanalSurAndalucia.ch',
+              'dmsat.rs':'DMSatTV.ch','tvrinternational.ro':'TVRomaniaInternational.ch',
+              'hrt4.hr':'HRT4.ch','ertcosmos.gr':'ERTWorld.ch'
+          }
+          mapping = {}
+          for cid in ids:
+              key = cid.casefold()
+              if key in aliases:
+                  match = lookup.get(aliases[key].casefold())
+              elif key == 'arte.fr':
+                  match = lookup.get('artefr.ch')
+              elif key == 'cartoonnetwork.ch':
+                  match = lookup.get('cartoonnetworkf.ch')
+              else:
+                  match = lookup.get(key) or lookup.get(key.rsplit('.',1)[0]+'.ch')
+              if match:
+                  mapping[cid] = match
+          reverse = {}
+          for cid, sid in mapping.items():
+              reverse.setdefault(sid, []).append(cid)
+          root = ET.Element('tv', {'generator-info-name':'Open-EPG / iptv-italia-ch','generator-info-url':'https://www.open-epg.com'})
+          for cid, sid in mapping.items():
+              node = copy.deepcopy(channels[sid])
+              node.set('id',cid)
+              root.append(node)
+          counts = Counter()
+          for p in source.findall('programme'):
+              for cid in reverse.get(p.get('channel'), []):
+                  node = copy.deepcopy(p)
+                  node.set('channel',cid)
+                  root.append(node)
+                  counts[cid] += 1
+          assert sum(counts.values()) > 100, 'No usable programme data'
+          print(f'{len(counts)}/{len(ids)} channels with programmes; {sum(counts.values())} programmes')
+          print('Unmatched/no programmes:', ', '.join(x for x in ids if not counts[x]))
+          ET.ElementTree(root).write('epg.xml', encoding='utf-8', xml_declaration=True)
+          PY
+      - name: Commit EPG only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add epg.xml
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh XMLTV programme guide'
+            git push origin HEAD:main
+          fi
