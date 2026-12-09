@@ -1916,10 +1916,6 @@
 <title>Al Jazeera Reels</title>
 <desc>S35480000 E2026120706Seven stories examine whether the countries maintain their founding principles and values.</desc>
 </programme>
-<programme start="20261209220400 +0000" stop="20261209221300 +0000" channel="almaghribia.ma">
-<title>Al Soorah Tatahaddath</title>
-<desc>S60320000 E575252580A comprehensive compilation of different footage that depicts various news, updates and happenings from around the world.</desc>
-</programme>
 <programme start="20261209221300 +0000" stop="20261209225700 +0000" channel="almaghribia.ma">
 <title>Maghreb Al Yawm</title>
 <desc>S45560000 E575252581The host invites prominent personalities to discuss the latest political, social and economic events that concern the Moroccan people.</desc>
@@ -2448,10 +2444,6 @@
 <title>Ardh Al Jamaal</title>
 <desc>S82460000 E590316393The narrator sheds light on Egypt's most popular tourist attractions and historical sites and features experts as they provide details about these places.</desc>
 </programme>
-<programme start="20261209212000 +0000" stop="20261209221000 +0000" channel="animaux.fr">
-<title>Super vétérinaire</title>
-<desc>S16 E2 — Betsy et Angel le chiotBetsy, un Cockapoo de neuf mois, subit une amputation à cause d'une gangrène, mais Noël propose un implant bionique pour sauver sa patte. Angel, un chiot Dogue de Bordeaux, souffre d'une déformation génétique des pattes avant.</desc>
-</programme>
 <programme start="20261209221000 +0000" stop="20261209230000 +0000" channel="animaux.fr">
 <title>Alaïs, tortue sauvage de Provence</title>
 <desc>Au cœur du massif des Maures, dans le Var, Jean-Yves Collet raconte l'histoire d'Alaïs, une tortue ayant atteint l'âge formidable de 82 ans. Des années 40 à nos jours, un récit captivant, tourné au plus près d'une espèce menacée d'extinction.</desc>
@@ -2627,10 +2619,6 @@
 <programme start="20261211075000 +0000" stop="20261211084000 +0000" channel="animaux.fr">
 <title>Le mystère du requin géant</title>
 <desc>En Australie-Méridionale, une équipe de scientifiques part à la recherche de requins géants pour les étudier et comprendre leur comportement lors d'une expédition à haut risque.</desc>
-</programme>
-<programme start="20261209211500 +0000" stop="20261209221500 +0000" channel="anixe.de">
-<title>Arche TV Fernsehkanzel</title>
-<desc>Es geht um Predigten einer evangelisch-reformierten Freikirche in Hamburg-Stellingen von Pastor Wolfgang Wegert und seinem Sohn. Seit 1995 werden die Gottesdienste aufgezeichnet und vielen Menschen über den Fernseher zugänglich gemacht.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209231500 +0000" channel="anixe.de">
 <title>Peter und Paul</title>
@@ -2927,10 +2915,6 @@
 <title>Buenos días Aragón</title>
 <desc>Espacio informativo matinal que incluye entrevistas y tertulias para mantener puntualmente informados a los aragoneses desde primera hora de la mañana. También se incluye la sección del tiempo y la sección de deportes (semanalmente).</desc>
 </programme>
-<programme start="20261209220000 +0000" stop="20261209222000 +0000" channel="alpha.de">
-<title>Die Frage</title>
-<desc>S102026 E62 — 146 Kilo, Dauerhunger, Food Noise: Wie die Abnehmspritze Anas Leben verändert hatMit Recherchen, Interviews und Reportagen kreisen Reporter heiss diskutierte Fragen ein.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209224000 +0000" channel="alpha.de">
 <title>Mayrs Magazin - Wissen für alle</title>
 <desc>S102026 E2026120490Günther Mayr präsentiert aktuelle Erkenntnisse aus der Forschung, die Lösungen für globale Probleme wie die Erderwärmung bieten. Zudem werden Mythen wissenschaftlich entlarvt und spannende Einblicke in Labore sowie Laborschauplätze gewährt.</desc>
@@ -3206,12 +3190,6 @@
 <programme start="20261211074500 +0000" stop="20261211090000 +0000" channel="alpha.de">
 <title>Panoramabilder</title>
 <desc>S38790000 E580669346Gezeigt werden schöne Panoramabilder von der Region München und der Umgebung.</desc>
-</programme>
-<programme start="20261209204500 +0000" stop="20261209221500 +0000" channel="onehd.de">
-<title>Agatha Christie's Poirot</title>
-<sub-title>Mord im Orient-Express</sub-title>
-<desc>Krimiserie</desc>
-<episode-num system="xmltv_ns">11.2.</episode-num>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209235000 +0000" channel="onehd.de">
 <title>Agatha Christie's Poirot</title>
@@ -4364,10 +4342,6 @@
 <programme start="20261211083500 +0000" stop="20261211084000 +0000" channel="bbc3cbbc.uk">
 <title>Duck and Frog</title>
 <desc>S1 E49 — Day OffDuck gets a rare day off and heads for a day at the spa. But once he sees that Frog is working there, he finds it impossible to relax.</desc>
-</programme>
-<programme start="20261209210000 +0000" stop="20261209221500 +0000" channel="bbc2.uk">
-<title>Detectorists</title>
-<desc>S62030000 E2022122625 — SpecialThe Danebury Metal Detecting Club is in trouble, developers are sniffing around, and after losing out on a big finder's fee, the club is going to need a miracle to help save their beloved scout hall. So when Lance manages to secure a permission to search ten acres of prime, undetected land, it looks like things could be on the up. But when a mysterious relic is unearthed, Lance breaks protocol, threatening his friendship with Andy and the future of the DMDC.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209223000 +0000" channel="bbc2.uk">
 <title>Mandy</title>
@@ -6215,10 +6189,6 @@
 <title>Histoires d'arvines</title>
 <desc>S102026 E2026110536 — Fully Destination Petite Arvine : Les accomplissementsL'émission dresse le portrait des vignerons et des artisans passionnés de terroir, offrant une plongée dans l'univers des vignes, de l'apiculture ou encore de la fabrication de sonnettes artisanales.</desc>
 </programme>
-<programme start="20261209220400 +0000" stop="20261209220900 +0000" channel="canalalphaju.ch">
-<title>Météo</title>
-<desc>S102026 E2026120908Toutes les prévisions météorologiques de la région du Jura et du Jura bernois.</desc>
-</programme>
 <programme start="20261209220900 +0000" stop="20261209223000 +0000" channel="canalalphaju.ch">
 <title>Jura show</title>
 <desc>S85730000 E2026120993Découvrez les personnalités qui font l'actualité du Jura et du Jura bernois de manière ludique.</desc>
@@ -6634,10 +6604,6 @@
 <programme start="20261211060600 +0000" stop="20261211090000 +0000" channel="canalalphaju.ch">
 <title>Rediffusion des programmes de la semaine</title>
 <desc>S102023 E2023092631Retrouvez tous les programmes de la semaine.</desc>
-</programme>
-<programme start="20261209220500 +0000" stop="20261209221100 +0000" channel="canalalphane.ch">
-<title>Météo</title>
-<desc>Toutes les prévisions météorologiques de la région du Jura et du Jura bernois.</desc>
 </programme>
 <programme start="20261209221100 +0000" stop="20261209223100 +0000" channel="canalalphane.ch">
 <title>Jura show</title>
@@ -7071,15 +7037,6 @@
 <title>Rediffusion des programmes de la semaine</title>
 <desc>Retrouvez tous les programmes de la semaine.</desc>
 </programme>
-<programme start="20261209215300 +0000" stop="20261209221100 +0000" channel="canalbde.ch">
-<title>Die News</title>
-</programme>
-<programme start="20261209221100 +0000" stop="20261209221300 +0000" channel="canalbde.ch">
-<title>Wetter</title>
-</programme>
-<programme start="20261209221300 +0000" stop="20261209221700 +0000" channel="canalbde.ch">
-<title>Der Adventskalender</title>
-</programme>
 <programme start="20261209221700 +0000" stop="20261209223500 +0000" channel="canalbde.ch">
 <title>Die News</title>
 </programme>
@@ -7388,15 +7345,6 @@
 </programme>
 <programme start="20261211081800 +0000" stop="20261211121800 +0000" channel="canalbde.ch">
 <title>Programm wird noch angekündigt</title>
-</programme>
-<programme start="20261209215900 +0000" stop="20261209221700 +0000" channel="canalbfr.ch">
-<title>L'info</title>
-</programme>
-<programme start="20261209221700 +0000" stop="20261209221900 +0000" channel="canalbfr.ch">
-<title>Météo</title>
-</programme>
-<programme start="20261209221900 +0000" stop="20261209222200 +0000" channel="canalbfr.ch">
-<title>Le calendrier de l'Avent</title>
 </programme>
 <programme start="20261209222200 +0000" stop="20261209222900 +0000" channel="canalbfr.ch">
 <title>Un jour, un savoir - Apprendre, évoluer, toute la vie</title>
@@ -8379,10 +8327,6 @@
 <title>Hoy en día</title>
 <desc>Magacín de actualidad y entretenimiento para informar, asesorar y debatir sobre los asuntos del día de la mano de Fernando Díaz de la Guardia, Paula Sánchez y Mercedes Lara.</desc>
 </programme>
-<programme start="20261209220500 +0000" stop="20261209221500 +0000" channel="carac1.ch">
-<title>Rencontrons-nous</title>
-<desc>À la rencontre des Suisses romands et de leur activité dans l'émission Rencontrons-nous. Autour d'une interview de trois minutes, l'émission permet d'en savoir plus sur un chef d'entreprise, un indépendant ou une association.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261209235500 +0000" channel="carac1.ch">
 <title>Red Dog</title>
 <desc>Dans la ville minière de Dampier, John et Nancy croisent la route d'un jeune chien errant et décident de le recueillir. Aussi surprenant qu'attachant, l'animal au pelage roux développe bientôt une formidable complicité avec ses hôtes.</desc>
@@ -8649,10 +8593,6 @@
 <programme start="20261211081000 +0000" stop="20261211110000 +0000" channel="carac2.ch">
 <title>Carac Musique</title>
 <desc>Le meilleur de la musique est présenté dans l'émission "Carac Musique".</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209221000 +0000" channel="carac3.ch">
-<title>Rencontrons-nous</title>
-<desc>À la rencontre des Suisses romands et de leur activité dans l'émission Rencontrons-nous. Autour d'une interview de trois minutes, l'émission permet d'en savoir plus sur un chef d'entreprise, un indépendant ou une association.</desc>
 </programme>
 <programme start="20261209221000 +0000" stop="20261210001000 +0000" channel="carac3.ch">
 <title>A l'ombre des regards</title>
@@ -9101,10 +9041,6 @@
 <programme start="20261211081000 +0000" stop="20261211090000 +0000" channel="carac5.ch">
 <title>Carac Musique</title>
 <desc>Le meilleur de la musique est présenté dans l'émission "Carac Musique".</desc>
-</programme>
-<programme start="20261209220500 +0000" stop="20261209221500 +0000" channel="cartoonnetwork.ch">
-<title>Adventure Time</title>
-<desc>S4 E2012101522 — La brume des souvenirsPersuadé que la musique lui attirera les bonnes grâces de la Princesse Chewing Gum, le Roi des Glaces s'incruste chez Marceline et lui demande de l'aider à composer une chanson. Cette dernière, au début réticente, se laisse convaincre.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209222500 +0000" channel="cartoonnetwork.ch">
 <title>Regular Show</title>
@@ -9793,10 +9729,6 @@
 <programme start="20261211082500 +0000" stop="20261211084000 +0000" channel="cartoonnetwork.ch">
 <title>Looney Tunes Cartoons</title>
 <desc>S4 E9 — Des funérailles pour Fudd / La chèvreElmer s'en prend une nouvelle fois à Bugs. Pour essayer de l'attraper, Elmer fait croire à Bugs qu'il est mort. / Porky s'est décidé à demander Pétunia en mariage. Alors qu'il montre la bague de fiançailles à Daffy, la chèvre de celui-ci l'avale.</desc>
-</programme>
-<programme start="20261209214500 +0000" stop="20261209222000 +0000" channel="cctv4.cn">
-<title>Discovery</title>
-<desc>S35260000 E590419438Discovery.</desc>
 </programme>
 <programme start="20261209222000 +0000" stop="20261209223000 +0000" channel="cctv4.cn">
 <title>Remember Nostalgia</title>
@@ -11518,10 +11450,6 @@
 <title>CNN Newsroom</title>
 <desc>S68460000 E578162278Daily headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors include Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.</desc>
 </programme>
-<programme start="20261209220000 +0000" stop="20261209222000 +0000" channel="comedycentral.de">
-<title>Animal Control</title>
-<desc>S2 E4 — Grosse Hunde und MinipferdeEmily versucht nun Frank zu unterstützen, bringt dabei aber die Ermittlungen in Gefahr. Victoria setzt ihre Bemühungen um die Einbürgerung fort. Eine Einweihungsfeier gerät völlig ausser Kontrolle und endet im puren Chaos.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209225000 +0000" channel="comedycentral.de">
 <title>The Daily Show</title>
 <desc>S95850000 E2026120906 — The Daily Show #31140Jon Stewart und das furchtlose News-Team der Daily Show widmen sich den grössten Schlagzeilen des Tages - mit unerschrockener Berichterstattung, professionellen Analysen und sachlichen Stellungnahmen.</desc>
@@ -12720,12 +12648,6 @@
 <programme start="20261211082500 +0000" stop="20261211101500 +0000" channel="dmax.it">
 <title>Border Security: Nord Europa</title>
 <desc>Un uomo afferma di essere stato in Danimarca per comprare un'anatra. Stefan lo ferma al confine con la Svezia e non trova nessuna anatra tra gli alcolici che ha portato con sé. Un uomo ad Arlanda si infuria.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209221000 +0000" channel="dmsat.rs">
-<title>Marketing</title>
-</programme>
-<programme start="20261209221000 +0000" stop="20261209222000 +0000" channel="dmsat.rs">
-<title>Estradne vesti</title>
 </programme>
 <programme start="20261209222000 +0000" stop="20261209230000 +0000" channel="dmsat.rs">
 <title>Muzicki program SMS CHAT</title>
@@ -14014,10 +13936,6 @@
 <programme start="20261211082500 +0000" stop="20261211094000 +0000" channel="France2.fr">
 <title>La maison des Maternelles</title>
 <desc>S102026 E2026121182Émission consacrée à la grossesse, à l'accouchement et aux jeunes parents. Tous les jours, les téléspectateurs s'informent à travers des conseils pratiques et des tutos, et partagent des expériences. Des spécialistes répondent à leurs questions.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209221500 +0000" channel="france24.fr">
-<title>Le journal</title>
-<desc>S39610000 E581022790Toutes les heures, 24 h sur 24, un journal de 10 minutes est présenté en direct de la salle de rédaction.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209223000 +0000" channel="france24.fr">
 <title>Economie + Info Intox</title>
@@ -16194,17 +16112,6 @@
 <sub-title>Umzug nach Afrika</sub-title>
 <desc>Zootierarzt Prof. Klaus Eulenberger muss einen langen Atem beweisen. Acht Zebras und fünf Säbelantilopen will er per Blasrohr in den Tiefschlaf "pusten". Die Tiere sollen ihre alten Gehege verlassen und in die neue Afrikasavanne umziehen.</desc>
 </programme>
-<programme start="20261209220400 +0000" stop="20261209220800 +0000" channel="hrt4.hr">
-<title>Reportaze</title>
-<sub-title>Jadran Mihelčič</sub-title>
-</programme>
-<programme start="20261209220800 +0000" stop="20261209221000 +0000" channel="hrt4.hr">
-<title>Bez komentara</title>
-</programme>
-<programme start="20261209221000 +0000" stop="20261209222000 +0000" channel="hrt4.hr">
-<title>Vijesti na engleskom jeziku</title>
-<desc>Vijesti na engleskom jeziku namijenjene turistima u Hrvatskoj.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209223000 +0000" channel="hrt4.hr">
 <title>Vijesti Na Spanjolskom Jeziku</title>
 <desc>Vijesti na španjolskom jeziku namijenjene turistima u Hrvatskoj.</desc>
@@ -17935,10 +17842,6 @@
 <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="kabeleinsdocu.de">
 <title>Pawn Stars - Die drei vom Pfandhaus</title>
 <desc>S5 E21 — Klein aber feinDie Jungs schätzen eine riesige Sammlung an Mini-Fahrrädern aus den 1970er Jahren auf ihren Wert. Danach hat Rick die Chance, einen besonderen Brief zu kaufen, während Corey und Chumlee einen historischen Baseballschläger begutachten.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209221500 +0000" channel="kanal9.ch">
-<title>Tagesinfo</title>
-<desc>Aktuelles, Relevantes, Interessantes: Die Sendung berichtet über die wichtigsten Ereignisse aus den Bereichen Politik, Wirtschaft, Wissenschaft, Sport, Kultur und Gesellschaft. Reportagen, Bilder, Interviews und geladene Gäste gehören zum Programm.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209223300 +0000" channel="kanal9.ch">
 <title>Tête à Tête</title>
@@ -21824,11 +21727,6 @@
 <title>17 ans et maman</title>
 <desc>S8 E13 — Décisions, décisionsAprès son arrestation, Amber sort de prison. Mackenzie découvre que Josh l'a trompée. Le petit ami de Cheyenne emménage à LA. Catelynn va surprendre Tyler. Bentley est contrarié.</desc>
 </programme>
-<programme start="20261209215000 +0000" stop="20261209222000 +0000" channel="ndr.de">
-<title>Im Rausch - Stell Dich Deiner Sucht!</title>
-<sub-title>Der Kontrollverlust</sub-title>
-<desc>Lukas offenbart der Gruppe, dass er süchtig nach Pornos ist. Leo spricht offen über ihre Social-Media-Abhängigkeit. Dana erzählt, wie ihre Kaufsucht ihr Leben bestimmt. Im Gruppencoaching mit Dr. Bastian Willenborg geht es zudem um Schuldgefühle.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209225000 +0000" channel="ndr.de">
 <title>Im Rausch - Stell Dich Deiner Sucht!</title>
 <sub-title>Die gute Sucht?</sub-title>
@@ -22602,10 +22500,6 @@
 <title>Reprise de la boucle</title>
 <desc>Reprise de la boucle des programmes par la chaîne, rediffusion des émissions.</desc>
 </programme>
-<programme start="20261209220000 +0000" stop="20261209221500 +0000" channel="ntv.de">
-<title>Nachrichten</title>
-<desc>S102026 E2026120953Berichtet wird über aktuelle Themen des Tages und die wichtigsten Entwicklungen in der Welt. Zudem werden Hintergründe und Einschätzungen von Politikern und Experten geliefert und es wird zusammengefasst, was die Menschen bewegt.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261209223000 +0000" channel="ntv.de">
 <title>ntv Wirtschaft</title>
 <desc>S96060000 E2026120956 — Folge 12_009Die Sendung behandelt aktuelle Wirtschafts-, Verbraucher- und Finanzthemen, erklärt Hintergründe und ordnet Entwicklungen ein. Experten und Reporter aus Frankfurt und New York berichten über Trends und Bewegungen an den Finanzmärkten.</desc>
@@ -23186,10 +23080,6 @@
 <title>FIS NOK Weltcup: Val di Fiemme: Skispringen Männer</title>
 <desc>Übertragungen von FIS Nordische Kombinations Wettkämpfen der Frauen und Männer.</desc>
 </programme>
-<programme start="20261209213000 +0000" stop="20261209221500 +0000" channel="orf2.at">
-<title>Spuren im Schweigen</title>
-<desc>Spuren im Schweigen.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261209235500 +0000" channel="orf2.at">
 <title>Alice Schwarzer</title>
 <desc>Diese Dokumentation porträtiert die Journalistin, Feministin und intellektuelle Alice Schwarzer. Ihr Werdegang ist Nachkriegsgeschichte und Evolutionsgeschichte der Frauenbewegung in einem und ein Leben in einem ununterbrochenen Kampfmodus.</desc>
@@ -23753,10 +23643,6 @@
 <programme start="20261211071500 +0000" stop="20261211085500 +0000" channel="planeteplus.fr">
 <title>Storyville</title>
 <desc>S102024 E2024102001 — Mercenaire - Dogs Of WarLes mercenaires opèrent dans les conflits armés du monde entier, et ils seraient environ 100 000 de nos jours. Depuis la période post-guerre froide, leur nombre et leurs activités ont augmenté. Un ancien mercenaire se confie.</desc>
-</programme>
-<programme start="20261209191500 +0000" stop="20261209221500 +0000" channel="pro7.de">
-<title>Joko &amp; Klaas gegen ProSieben</title>
-<desc>S9 E11 — Episode 11Joko Winterscheidt und Klaas Heufer-Umlauf spielen um 15 Minuten voller Freiheit in Form von Live-Sendezeit. Die beiden treten diesmal gegen Hannah Herzsprung, Florian David Fitz, Badmómzjay, Nico Santos und Karolin Kandler an.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209231500 +0000" channel="pro7.de">
 <title>In the Dark - Wer übersteht die Nacht?</title>
@@ -25213,16 +25099,6 @@
 <programme start="20261211070000 +0000" stop="20261211085000 +0000" channel="Rai3.it">
 <title>Agorà</title>
 <desc>S102026 E2026121137L'appuntamento con il racconto della politica e delle notizie dell'attualità, dall'Italia e dall'estero, con spazi di commento dei temi caldi del giorno e attenzione alle difficoltà e alle speranze dei cittadini.</desc>
-</programme>
-<programme start="20261209215500 +0000" stop="20261209221000 +0000" channel="raigulp.it">
-<title>Super Spike Ball</title>
-<sub-title>Lucky Squad abbiamo un problema!</sub-title>
-<desc>Lee è incuriosito dallo spazio e porta sempre con sé il suo libro delle stelle e un piccolo telescopio. In seguito, i TechnoGeek sfidano il gruppo su una stazione spaziale, tra meteoriti, gravità di altri pianeti e luce solare.</desc>
-</programme>
-<programme start="20261209221000 +0000" stop="20261209222000 +0000" channel="raigulp.it">
-<title>Street Football: La compagnia dei celestini</title>
-<sub-title>Un mister per i celestini</sub-title>
-<desc>La Compagnia dei Celestini perde il suo spirito di squadra. I suoi giocatori decidono quindi di scegliere un nuovo allenatore. Tuttavia i metodi del preparatore non sono universalmente apprezzati.</desc>
 </programme>
 <programme start="20261209222000 +0000" stop="20261209230000 +0000" channel="raigulp.it">
 <title>Street Football: La compagnia dei celestini</title>
@@ -27004,14 +26880,6 @@
 <sub-title>Canne: nascita di una superpotenza</sub-title>
 <desc>Il 2 agosto del 216 a.C., a Canne, Annibale infligge a Roma una sconfitta destinata a diventare leggendaria. Tutto sembra perduto, la minaccia è alle porte della città.</desc>
 </programme>
-<programme start="20261209220500 +0000" stop="20261209221000 +0000" channel="raiyoyo.it">
-<title>One love</title>
-<desc>S1 E21 — Il fantasma LenzuolinoAll'asilo, Shila ha dato vita a un disegno enigmatico e affascinante: il fantasma Lenzuolino. Con un mix di mistero, buffonate, paura, bellezza e bruttezza, questo personaggio unico incarna un po' di bontà e un po' di malizia.</desc>
-</programme>
-<programme start="20261209221000 +0000" stop="20261209222000 +0000" channel="raiyoyo.it">
-<title>One love</title>
-<desc>S1 E22 — La paura di crescereNel Parco Giochi, l'attenzione di Amo e Ama è catturata da Berry, che, con il suo cannocchiale d'ingrandimento, sta scrutando qualcosa appeso al ramo di un albero, suscitando la loro curiosità e innescando una piccola avventura nel parco.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209222500 +0000" channel="raiyoyo.it">
 <title>Dixiland</title>
 <desc>S2 E13 — Dixi e la pizzaOggi è un giorno molto speciale, poiché Tribo ha deciso di preparare la pizza per tutti. Chiede a Dixi di essere il suo aiutante per l'occasione.</desc>
@@ -27999,11 +27867,6 @@
 <programme start="20261211082500 +0000" stop="20261211084000 +0000" channel="raiyoyo.it">
 <title>Piripinguini</title>
 <desc>S1 E46 — Una vacanza da granchiQuando Norman la Balena, una guida turistica alle prime armi, si trova in difficoltà, i Piripinguini decidono di aiutarlo intrattenendo una famiglia di granchi turisti in visita. Tuttavia, il gruppo fatica a soddisfare le loro continue richieste.</desc>
-</programme>
-<programme start="20261209211500 +0000" stop="20261209221500 +0000" channel="rbb.de">
-<title>ARD History</title>
-<sub-title>Russlands wilde 90er - Zwischen Demokratie und Putin</sub-title>
-<desc>Zeitzeugen berichten über ihre Erinnerungen an das Russland kurz nach dem Fall der Sowjetunion. Obwohl der Präsident Boris Jelzin Demokratie und Wohlstand versprach, erinnern sich viele Russen eher an die Entstehung der Oligarchie und Kriege.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261210000000 +0000" channel="rbb.de">
 <title>Sonnenstadt</title>
@@ -29206,10 +29069,6 @@
 <sub-title>Oeuf rare</sub-title>
 <episode-num system="xmltv_ns">3.10.</episode-num>
 </programme>
-<programme start="20261209201000 +0000" stop="20261209221000 +0000" channel="rmcstory.fr">
-<title>300</title>
-<desc>En 485 avant notre ère, Xerxès succède à Darius Ier sur le trône de l'empire perse. Rapidement, les grandes cités grecques comprennent qu'une nouvelle guerre s'annonce. Athènes, Thèbes, Corinthe et Délos se rallient à Sparte qui dispose de la meilleure armée. En 480, le roi spartiate Léonidas est nommé commandant en chef de cette union militaire de la dernière chance. Lorsque la flotte perse rallie les fantassins de Xerxès, les troupes grecques prennent peur.</desc>
-</programme>
 <programme start="20261209221000 +0000" stop="20261209231500 +0000" channel="rmcstory.fr">
 <title>300 : La vraie histoire de la bataille des Thermopyles</title>
 <desc>Découvrez la véritable histoire des 300 Spartiates et leur résistance légendaire face à la puissante armée perse. Alors que le film à succès "300" a réécrit l'histoire, ce documentaire, révèle la véritable histoire des Thermopyles.</desc>
@@ -30318,10 +30177,6 @@
 <title>Rex, chien flic</title>
 <desc>S7 E12 — La chasse au trèsorTarantini a injecté un poison mortel à Rex afin d'obliger Terzani à l'aider à retrouver l'endroit où est enterré le trésor. Une course contre-la-montre s'engage pour sauver Rex.</desc>
 </programme>
-<programme start="20261209211500 +0000" stop="20261209221500 +0000" channel="rtl2.de">
-<title>Naked Attraction - Dating hautnah</title>
-<desc>S4 E4 — Sarai und MarioDas 30-jährige Tattoo-Model Sarai arbeitet hauptberuflich als Vermögensberaterin. Bei Naked Attraction hofft sie auf einen Mann mit schönen Händen, der richtig zupacken kann. Auch Mario aus Düren sucht seinen Traummann. Nach sechs Monaten Singledasein wünscht er sich endlich wieder einen Partner an seiner Seite, der auch gerne ein paar Rundungen haben darf.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261209231500 +0000" channel="rtl2.de">
 <title>Naked Attraction - Dating hautnah</title>
 <desc>S2 E2 — Andrew und MichaelaSechs Singles präsentieren sich nackt. Nach und nach werden die Körper der Kandidaten aufgedeckt. Das Gesicht wird zuletzt enthüllt. Diesmal suchen sich Andrew und Michaela ihren jeweiligen Traumpartner aus, den sie dann näher kennenlernen werden.</desc>
@@ -30457,10 +30312,6 @@
 <programme start="20261211080000 +0000" stop="20261211090000 +0000" channel="rtl2.de">
 <title>Der Trödeltrupp - Das Geld liegt im Keller</title>
 <desc>S102013 E300 — Ilona kann nachts kaum noch schlafenIlonas Mutter leidet an Kaufsucht und hat damit bereits die Wohnung bis oben hin vollgestellt. Zum Teil sind die Waren sogar noch originalverpackt. Ilona weiss, dass Mutter Ilona wertvollen Schmuck in einem Tresor aufbewahrt, doch seit einem Jahr ist der Schlüssel dazu unauffindbar. Nun sollen der Trödeltrupp und Freunde helfen, diesen wiederzufinden.</desc>
-</programme>
-<programme start="20261209212300 +0000" stop="20261209221400 +0000" channel="rtpi.pt">
-<title>Joker</title>
-<desc>S11 E35 — Episode 35Vasco Palmeirim recebe Nuno Silva, um gestor de contas de uma multinacional.</desc>
 </programme>
 <programme start="20261209221400 +0000" stop="20261209224500 +0000" channel="rtpi.pt">
 <title>Palavra aos Diretores</title>
@@ -30609,10 +30460,6 @@
 <programme start="20261211060000 +0000" stop="20261211100000 +0000" channel="rtpi.pt">
 <title>Bom Dia Portugal</title>
 <desc>S15800000 E562366029O programa dedica espaços específicos às notícias da atualidade nacional e internacional, desporto, meteorologia, trânsito e economia.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209221000 +0000" channel="RTS1.ch">
-<title>Swiss Loto</title>
-<desc>S13240000 E2026010301Une émission hebdomadaire sur le tirage du Swiss Lotto.</desc>
 </programme>
 <programme start="20261209221000 +0000" stop="20261210001500 +0000" channel="RTS1.ch">
 <title>Itinéraire d'un enfant gâté</title>
@@ -31430,10 +31277,6 @@
 <title>Die Gruaberin</title>
 <desc>S1 E2026120497 — Mit Monika Gruber und Schauspielerin Nina ProllMonika Gruber trifft spannende, interessante, lustige und unterhaltsame Menschen.</desc>
 </programme>
-<programme start="20261209180000 +0000" stop="20261209221500 +0000" channel="showturk.tr">
-<title>Sevdan Bir Ateş</title>
-<desc>S47600000 E590897701Sevdan Bir Ateş.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261210004500 +0000" channel="showturk.tr">
 <title>Kızılcık Şerbeti</title>
 <desc>S2730000 E590897702Kızılcık Şerbeti.</desc>
@@ -31909,10 +31752,6 @@
 <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="skynews.uk">
 <title>Mornings with Jones and Melbourne</title>
 <desc>S90270000 E560528091Kamali Melbourne and Anna Jones bring all the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-</programme>
-<programme start="20261209210000 +0000" stop="20261209221500 +0000" channel="sport1.de">
-<title>SPORT1 DEEP DIVE</title>
-<desc>S49920000 E2026110807 — Reiner CalmundIm SPORT1 DEEP DIVE begrüsst Host Lenny Peteanu diesmal Reiner Calmund. Der ehemalige Fussballmanager blickt auf bewegende Momente seines Lebens und prägende Stationen seiner Karriere zurück.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209231500 +0000" channel="sport1.de">
 <title>Härtetest extrem</title>
@@ -32435,14 +32274,6 @@
 <title>SRF bi de Lüt - Männerküche</title>
 <sub-title>Männerküche - Rolf Röllin aus Neuheim ZG</sub-title>
 <desc>Reality</desc>
-</programme>
-<programme start="20261209214500 +0000" stop="20261209221000 +0000" channel="SRFinfo.ch">
-<title>10 vor 10</title>
-<desc>S102026 E2026120923Das Tagesgeschehen mit den aktuellsten und brisantesten Themen aus der Schweiz wird vorgestellt. In Reportagen, Porträts und Live-Gesprächen werden die Hintergründe von Schlagzeilen sowie das Geschehen aus dem In- und Ausland erläutert.</desc>
-</programme>
-<programme start="20261209221000 +0000" stop="20261209221500 +0000" channel="SRFinfo.ch">
-<title>Meteo - Spätausgabe</title>
-<desc>S102026 E2026120957In dieser Spätausgabe werden die Wetteraussichten für die gesamte Schweiz vorgestellt.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209222500 +0000" channel="SRFinfo.ch">
 <title>Telesguard</title>
@@ -33510,9 +33341,6 @@
 <title>Landesschau Baden-Württemberg</title>
 <desc>Den Finger stets am Puls des Landes und seiner Menschen: Die Sendung zeigt Reportagen und gibt zudem Hintergrundinformationen zu aktuellen Themen in Baden-Württemberg, zu denen interessante Gäste ins Studio eingeladen werden.</desc>
 </programme>
-<programme start="20261209214000 +0000" stop="20261209221000 +0000" channel="t18.fr">
-<title>Pour tout dire</title>
-</programme>
 <programme start="20261209221000 +0000" stop="20261209231500 +0000" channel="t18.fr">
 <title>Pour tout dire</title>
 </programme>
@@ -33812,10 +33640,6 @@
 <programme start="20261211065000 +0000" stop="20261211135500 +0000" channel="tele5.de">
 <title>Infomercial</title>
 <desc>Die Sendung bietet allerlei Artikel für den Haushalt und den Lifestyle direkt zum Kauf an.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209222000 +0000" channel="telebaern.tv">
-<title>TeleBärn News</title>
-<desc>S102026 E2026120948Die Sendung berichtet täglich über die aktuellen Nachrichten aus der Region und informiert über Politik, Wirtschaft, Sport, Kultur und Gesellschaft. Die Redaktion informiert dabei immer schnell, direkt und aus nächster Nähe.</desc>
 </programme>
 <programme start="20261209222000 +0000" stop="20261209223000 +0000" channel="telebaern.tv">
 <title>+41 - Das Schweizer Reportagemagazin</title>
@@ -35421,10 +35245,6 @@
 <title>Direttissima</title>
 <desc>Tutti gli ultimi aggiornamenti riguardanti le notizie più recenti, a cura della redazione.</desc>
 </programme>
-<programme start="20261209202500 +0000" stop="20261209222000 +0000" channel="tmc.fr">
-<title>Dirty Dancing</title>
-<desc>Dans les années soixante, Bébé passe des vacances familiales ennuyeuses jusqu'au jour où elle apprend que des animateurs du village estival forment une troupe de danse.</desc>
-</programme>
 <programme start="20261209222000 +0000" stop="20261209235500 +0000" channel="tmc.fr">
 <title>De Dirty Dancing à Ghost : le destin brisé de Patrick Swayze</title>
 <desc>Patrick Swayze est mort en 2009, mais il reste l'un des acteurs les plus populaires. La raison ? Un incroyable charisme et des rôles inoubliables. Son succès, il le doit à sa persévérance, à son travail acharné ainsi qu'à sa sensibilité.</desc>
@@ -35530,10 +35350,6 @@
 <programme start="20261211074500 +0000" stop="20261211093000 +0000" channel="tmc.fr">
 <title>Un Noël pour deux : Coup de foudre en ville</title>
 <desc>Encore attristée par la mort de son oncle, Meg décide de passer quelques jours à Salt Lake City chez sa sœur, Jennifer, tandis que celle-ci rentre dans leur ville natale pour être auprès de leurs parents.</desc>
-</programme>
-<programme start="20261209213000 +0000" stop="20261209222100 +0000" channel="escales.fr">
-<title>Gyalu-Ri Récit d'une jeunesse</title>
-<desc>Au sommet de l'Himalaya indien, trois skieurs de pente raide nourrissent un rêve audacieux : conquérir la face nord du Nun-Kun en ski. Mais à mesure que leur ascension progresse, le rêve se heurte à la dure réalité de l'alpinisme.</desc>
 </programme>
 <programme start="20261209222100 +0000" stop="20261209231300 +0000" channel="escales.fr">
 <title>Everest in winter</title>
@@ -35816,10 +35632,6 @@
 <programme start="20261211050000 +0000" stop="20261211100000 +0000" channel="tv24.ch">
 <title>MediaShop</title>
 <desc>S91790000 E580167564Die Sendung stellt neue Produktinnovationen vor. Die Zuschauer können direkt von zu Hause bestellen.</desc>
-</programme>
-<programme start="20261209213800 +0000" stop="20261209221100 +0000" channel="tv5monde.fr">
-<title>L'actu</title>
-<desc>S20450000 E579623837Le journal télévisé de TV Monaco. Présenté par : Ambre Gstalder.</desc>
 </programme>
 <programme start="20261209221100 +0000" stop="20261210000000 +0000" channel="tv5monde.fr">
 <title>Un dimanche à la campagne</title>
@@ -36405,10 +36217,6 @@
 <title>Découvertes</title>
 <desc>S11540000 E584605797Découvrez les lieux mythiques d'Israël, en 360 degrés, le vendredi et le samedi.</desc>
 </programme>
-<programme start="20261209210000 +0000" stop="20261209221500 +0000" channel="tveinternacional.es">
-<title>La revuelta</title>
-<desc>S3 E2026120900Las atípicas entrevistas de David Broncano, además de un plantel de cómicos sin prejuicios, son la bandera de un programa en el que nunca se sabe qué va a pasar. Jorge Ponce, Ricardo Castella y Grison ponen música y humor al programa.</desc>
-</programme>
 <programme start="20261209221500 +0000" stop="20261209234500 +0000" channel="tveinternacional.es">
 <title>Hitster: El juego de los grandes éxitos</title>
 <desc>S29240000 E590409668Concurso musical basado en el popular juego de mesa en el que dos equipos compiten por construir una línea temporal de temas musicales icónicos.</desc>
@@ -36644,10 +36452,6 @@
 <programme start="20261211055000 +0000" stop="20261211115000 +0000" channel="tvmonaco.fr">
 <title>Slow TV Région</title>
 <desc>La Slow TV consiste à regarder un programme très lent et de très longue durée, comme "Le brame du cerf", plus longue émission animalière de France, qui ne dure pas moins de 500 heures.</desc>
-</programme>
-<programme start="20261209214500 +0000" stop="20261209221500 +0000" channel="tvppolonia.pl">
-<title>Tygodnik Moralnego Niepokoju</title>
-<desc>Tygodnik Moralnego Niepokoju to projekt telewizyjny Kabaretu Moralnego Niepokoju. Artysci zakladaja kabaretowe studio telewizyjne, w ktorym zamierzaja przedstawic obraz wspolczesnej Polski w krzywym zwierciadle satyry.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209224500 +0000" channel="tvppolonia.pl">
 <title>Panorama</title>
@@ -38449,10 +38253,6 @@
 <programme start="20261211083000 +0000" stop="20261211091500 +0000" channel="zdfinfohd.de">
 <title>Big Dope - Milliardengeschäft mit dem Schmerz</title>
 <desc>S29850000 E2025101901 — Amerikas Opioid-EpidemieIn den USA stirbt alle fünf Minuten ein Mensch an einer Überdosis. Erfahren Sie, wie die verheerende Opioid-Epidemie durch die Markteinführung des Schmerzmittels OxyContin eines Pharmaunternehmens in den 1990er Jahren ausgelöst wurde.</desc>
-</programme>
-<programme start="20261209213000 +0000" stop="20261209221500 +0000" channel="zdfneo.de">
-<title>KRANK Berlin</title>
-<desc>S1 E6 — SelbstmedikationZanna und Emina überlegen, wie es weitergehen soll. Ben hat mit einer posttraumatischen Belastungsstörung zu kämpfen. Dom macht einen Fehler mit schwerwiegenden Folgen.</desc>
 </programme>
 <programme start="20261209221500 +0000" stop="20261209234500 +0000" channel="zdfneo.de">
 <title>Aktenzeichen XY... ungelöst</title>
