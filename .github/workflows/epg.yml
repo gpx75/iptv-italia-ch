@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/epg.yml'
+      - 'playlist.m3u'
   workflow_dispatch:
   schedule:
     - cron: '23 0,12 * * *'
