@@ -1284,10 +1284,6 @@
 <title>Sous le soleil</title>
 <desc>S8 E28 — Un goût de cendresPour aider Greg à retrouver un travail, Laure investit ses économies dans l'installation d'un club de voile à St-Tropez. La plage brûle accidentellement. Parce qu'elle a besoin d'argent pour Greg, Laure exige que Jess la rembourse immédiatement. Aurélie fuit ses responsabilités de mère. Thibault tente de la faire réagir.</desc>
 </programme>
-<programme start="20261209192000 +0000" stop="20261209220500 +0000" channel="ab3.tv">
-<title>Le Hobbit : un voyage inattendu</title>
-<desc>Bilbon n'est plus tout jeune et décide d'entamer la rédaction de ses Mémoires ; il commence par faire le récit de l'aventure qu'il vécut quelque soixante ans plus tôt. Il se remémore notamment, alors qu'il profitait paisiblement de sa journée, l'arrivée du sorcier Gandalf. Ce dernier avait vu en lui la personne capable d'aider des nains barbus à retrouver leur trésor volé par le terrifiant dragon Smaug.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261210002600 +0000" channel="ab3.tv">
 <title>Hook ou la revanche du Capitaine Crochet</title>
 <desc>Peter Pan est devenu adulte, malgré tout. Mais le Capitaine Crochet se venge et enlève ses enfants, forçant Peter à revenir au pays Imaginaire.</desc>
@@ -1919,10 +1915,6 @@
 <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="aljazeera.com">
 <title>Al Jazeera Reels</title>
 <desc>S35480000 E2026120706Seven stories examine whether the countries maintain their founding principles and values.</desc>
-</programme>
-<programme start="20261209213000 +0000" stop="20261209220400 +0000" channel="almaghribia.ma">
-<title>Nashrat Al Akhbar Al Maghrebeyyah</title>
-<desc>S98620000 E575252579A comprehensive compilation of reports and interviews that depict the latest social and political updates, news and developments from Morocco.</desc>
 </programme>
 <programme start="20261209220400 +0000" stop="20261209221300 +0000" channel="almaghribia.ma">
 <title>Al Soorah Tatahaddath</title>
@@ -6223,10 +6215,6 @@
 <title>Histoires d'arvines</title>
 <desc>S102026 E2026110536 — Fully Destination Petite Arvine : Les accomplissementsL'émission dresse le portrait des vignerons et des artisans passionnés de terroir, offrant une plongée dans l'univers des vignes, de l'apiculture ou encore de la fabrication de sonnettes artisanales.</desc>
 </programme>
-<programme start="20261209215900 +0000" stop="20261209220400 +0000" channel="canalalphaju.ch">
-<title>Le calendrier de l'Avent</title>
-<desc>S3550000 E2026120926 — Jura et Jura bernoisDonner de la voix pour célébrer l'Avent. Chaque jour, une classe du primaire de la région de l'Arc jurassien chante autour du thème de Noël. Ouvrir une fenêtre sur l'école, aux amis, parents ou grands-parents . C'est la fête de Noël pour tous...</desc>
-</programme>
 <programme start="20261209220400 +0000" stop="20261209220900 +0000" channel="canalalphaju.ch">
 <title>Météo</title>
 <desc>S102026 E2026120908Toutes les prévisions météorologiques de la région du Jura et du Jura bernois.</desc>
@@ -6646,11 +6634,6 @@
 <programme start="20261211060600 +0000" stop="20261211090000 +0000" channel="canalalphaju.ch">
 <title>Rediffusion des programmes de la semaine</title>
 <desc>S102023 E2023092631Retrouvez tous les programmes de la semaine.</desc>
-</programme>
-<programme start="20261209220000 +0000" stop="20261209220500 +0000" channel="canalalphane.ch">
-<title>Le calendrier de l'Avent</title>
-<sub-title>Jura et Jura bernois</sub-title>
-<desc>Donner de la voix pour célébrer l'Avent. Chaque jour, une classe du primaire de la région de l'Arc jurassien chante autour du thème de Noël. Ouvrir une fenêtre sur l'école, aux amis, parents ou grands-parents . C'est la fête de Noël pour tous...</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261209221100 +0000" channel="canalalphane.ch">
 <title>Météo</title>
@@ -8396,10 +8379,6 @@
 <title>Hoy en día</title>
 <desc>Magacín de actualidad y entretenimiento para informar, asesorar y debatir sobre los asuntos del día de la mano de Fernando Díaz de la Guardia, Paula Sánchez y Mercedes Lara.</desc>
 </programme>
-<programme start="20261209200500 +0000" stop="20261209220500 +0000" channel="carac1.ch">
-<title>5ème Set</title>
-<desc>A presque 38 ans, Thomas est un joueur de tennis qui n'a jamais connu de gloire. Aujourd’hui, il se prépare à ce qui devrait être son dernier tournoi. Subitement enivré par un désir de sauver son honneur, il se lance dans un combat homérique.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261209221500 +0000" channel="carac1.ch">
 <title>Rencontrons-nous</title>
 <desc>À la rencontre des Suisses romands et de leur activité dans l'émission Rencontrons-nous. Autour d'une interview de trois minutes, l'émission permet d'en savoir plus sur un chef d'entreprise, un indépendant ou une association.</desc>
@@ -8542,10 +8521,6 @@
 <programme start="20261211081000 +0000" stop="20261211100500 +0000" channel="carac1.ch">
 <title>Carac Musique</title>
 <desc>Le meilleur de la musique est présenté dans l'émission "Carac Musique".</desc>
-</programme>
-<programme start="20261209215500 +0000" stop="20261209220500 +0000" channel="carac2.ch">
-<title>Rencontrons-nous</title>
-<desc>À la rencontre des Suisses romands et de leur activité dans l'émission Rencontrons-nous. Autour d'une interview de trois minutes, l'émission permet d'en savoir plus sur un chef d'entreprise, un indépendant ou une association.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261210002500 +0000" channel="carac2.ch">
 <title>Spotlight</title>
@@ -9126,10 +9101,6 @@
 <programme start="20261211081000 +0000" stop="20261211090000 +0000" channel="carac5.ch">
 <title>Carac Musique</title>
 <desc>Le meilleur de la musique est présenté dans l'émission "Carac Musique".</desc>
-</programme>
-<programme start="20261209215500 +0000" stop="20261209220500 +0000" channel="cartoonnetwork.ch">
-<title>Adventure Time</title>
-<desc>S4 E2012100855 — L'empire de GuntherAlors que le roi des glaces est absent, Gunther, son fidèle pingouin, s'empare de son œil démoniaque. Le royaume de la confiserie est alors envahi d'une nuée de pingouins tous plus idiots les uns que les autres.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261209221500 +0000" channel="cartoonnetwork.ch">
 <title>Adventure Time</title>
@@ -16223,10 +16194,6 @@
 <sub-title>Umzug nach Afrika</sub-title>
 <desc>Zootierarzt Prof. Klaus Eulenberger muss einen langen Atem beweisen. Acht Zebras und fünf Säbelantilopen will er per Blasrohr in den Tiefschlaf "pusten". Die Tiere sollen ihre alten Gehege verlassen und in die neue Afrikasavanne umziehen.</desc>
 </programme>
-<programme start="20261209214400 +0000" stop="20261209220400 +0000" channel="hrt4.hr">
-<title>Studio 4</title>
-<sub-title>U fokusu</sub-title>
-</programme>
 <programme start="20261209220400 +0000" stop="20261209220800 +0000" channel="hrt4.hr">
 <title>Reportaze</title>
 <sub-title>Jadran Mihelčič</sub-title>
@@ -17636,10 +17603,6 @@
 <title>Minder</title>
 <sub-title>Tethered Goat</sub-title>
 <desc>Terry is assigned to be a bodyguard for an Arab banker who is so nervous that he insists on carrying a gun.</desc>
-</programme>
-<programme start="20261209191500 +0000" stop="20261209220500 +0000" channel="kabel1.de">
-<title>Tatsächlich... Liebe</title>
-<desc>Zwei Monate vor Weihnachten in London: Parallel entwickeln sich zehn verschiedene Geschichten über die Liebe, die sich am 24. Dezember miteinander verbinden. Darunter befinden sich der Premierminister, der in seine Köchin verknallt ist, ein Witwer, dessen Sohn dem ultimativen Schuljungentraum hinterherjagt, ein Schriftsteller, der sich in seine portugiesische Haushälterin verliebt und eine hingebungsvolle Ehefrau und Mutter, die sich um ihren wahrscheinlich untreuen Ehemann kümmert.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261210003000 +0000" channel="kabel1.de">
 <title>Phenomenon - Das Unmögliche wird wahr</title>
@@ -21345,10 +21308,6 @@
 <sub-title>L'infiltrato</sub-title>
 <desc>Gli agenti continuano a pedinare Giulio Macrì. Giovanna contatta Nini, un collega di Palermo, il quale la raggiunge a Roma per indagare sulle attività illecite attualmente in corso.</desc>
 </programme>
-<programme start="20261209211000 +0000" stop="20261209220500 +0000" channel="mezzo.fr">
-<title>Richard Strauss et ses héroïnes</title>
-<desc>Divorce ! Après six ans de mariage, Pauline, fille d'un général, colérique et chroniquement jalouse, en a assez de Richard Strauss. Pauline l'avait toujours su : son mari, le plus important compositeur allemand de son époque, la trompe.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261209231000 +0000" channel="mezzo.fr">
 <title>Chick Corea et Steve Kujala - Munich</title>
 <desc>Chick Corea et Steve Kujala - Munich.</desc>
@@ -21608,10 +21567,6 @@
 <programme start="20261211075500 +0000" stop="20261211085500 +0000" channel="more4.uk">
 <title>Teleshopping</title>
 <desc>S13290000 E582673386Presenting the latest products live on television that can be ordered directly. The product range extends from vacuum cleaners and bath towels to sports equipment.</desc>
-</programme>
-<programme start="20261209214500 +0000" stop="20261209220500 +0000" channel="mtvfrance.fr">
-<title>Date Me Right Now (Distribution Version)</title>
-<desc>S1 E2 — Tu es habile de tes mains ?À Soho, Tiana doit choisir entre un fan de sauce piquante et une femme qui adore les chats, tandis qu'à Newcastle, Tom, malchanceux en amour, fait des rencontres avec l'aide de Kim Cumberbatch.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261209223000 +0000" channel="mtvfrance.fr">
 <title>Date Me Right Now (Distribution Version)</title>
@@ -27049,10 +27004,6 @@
 <sub-title>Canne: nascita di una superpotenza</sub-title>
 <desc>Il 2 agosto del 216 a.C., a Canne, Annibale infligge a Roma una sconfitta destinata a diventare leggendaria. Tutto sembra perduto, la minaccia è alle porte della città.</desc>
 </programme>
-<programme start="20261209215500 +0000" stop="20261209220500 +0000" channel="raiyoyo.it">
-<title>One love</title>
-<desc>S1 E20 — Tex cerca merendaAll'asilo, durante una vivace partita di 'Belle statuine', gli abbraccini vengono interrotti dalla voce del Robot Custode che li invita a interrompere il gioco e a dirigersi fuori per la merenda.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261209221000 +0000" channel="raiyoyo.it">
 <title>One love</title>
 <desc>S1 E21 — Il fantasma LenzuolinoAll'asilo, Shila ha dato vita a un disegno enigmatico e affascinante: il fantasma Lenzuolino. Con un mix di mistero, buffonate, paura, bellezza e bruttezza, questo personaggio unico incarna un po' di bontà e un po' di malizia.</desc>
@@ -29375,10 +29326,6 @@
 <title>Les Grandes Gueules : débat, société, diversité</title>
 <desc>S47290000 E2026040866 — Les grandes gueules : dÉbat, sociÉtÉ, diversitÉLa bande des grandes gueules accueille tout au long de l'année des nouveaux intervenants représentatifs de la diversité de la société française et aborde sans tabou tous les sujets de société qui font l'actualité.</desc>
 </programme>
-<programme start="20261209215500 +0000" stop="20261209220500 +0000" channel="RSILa1.ch">
-<title>Lotto svizzero</title>
-<desc>S102026 E2026120953Scopriamo se la dea Fortuna ci sorride, osservando i numeri che vengono estratti dall'urna.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261210003500 +0000" channel="RSILa1.ch">
 <title>Il colore viola</title>
 <desc>Una donna di colore, dal sud, lotta per ritrovare la sua identità dopo quarant'anni di abusi da parte del padre, e non solo.</desc>
@@ -31546,10 +31493,6 @@
 <programme start="20261211060000 +0000" stop="20261211090000 +0000" channel="showturk.tr">
 <title>Sandik Kokusu</title>
 <desc>S19590000 E590897666Sandik Kokusu.</desc>
-</programme>
-<programme start="20261209211000 +0000" stop="20261209220500 +0000" channel="sixx.de">
-<title>Dr House</title>
-<desc>S6 E2 — Einer flog in das KuckucksnestHouse hat ein schlechtes Gewissen, da er am Unfall von Freedom Master schuld ist. Er erklärt sich dazu bereit, seine Medikamente einzunehmen und an den Einzelsitzungen von Dr. Nolan teilzunehmen. Bald fangen die beiden eine Affäre miteinander an.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261209230500 +0000" channel="sixx.de">
 <title>Dr House</title>
@@ -34922,10 +34865,6 @@
 <title>Amici in affitto</title>
 <desc>S102026 E2026121173La diretta del programma mattutino di Radio3i insieme a Margherita Zanatta e Maxi B. Una valvola che permette agli ascoltatori di sfogarsi su qualunque sia il problema o turbamento del momento.</desc>
 </programme>
-<programme start="20261209210000 +0000" stop="20261209220500 +0000" channel="TF1.fr">
-<title>Esprits criminels</title>
-<desc>S18 E10 — Bas les masquesLe disciple et l'ingénieur kidnappent Voit et Ochoa et tentent de faire replonger Voit dans ses tendances meurtrières. L'unité essaye de les localiser et de mettre fin au réseau Sicarius une bonne fois pour toutes.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261209230500 +0000" channel="TF1.fr">
 <title>Esprits criminels</title>
 <desc>S17 E8 — Là où tout a commencéLe DSC essaie de devancer Jade et Damien, en proie à une folie meurtrière. Rossi doit s'adresser à un ancien amour pour découvrir les secrets du programme d'Étoile d'or. Tyler et Rebecca essaient de faire pression sur l'avocat d'Elias Voit.</desc>
@@ -37743,10 +37682,6 @@
 <title>Gefragt - Gejagt</title>
 <desc>Vier Mitwirkende treten in einem schnellen Wissenstest einzeln gegen die Zeit an, um ein finanzielles Guthaben aufzubauen. Anschliessend müssen sie den Betrag in direkten Duellen gegen ein fundiertes Expertenwissen erfolgreich verteidigen.</desc>
 </programme>
-<programme start="20261209210400 +0000" stop="20261209220500 +0000" channel="welt.de">
-<title>Fähren - Wo jede Minute zählt</title>
-<desc>Fähren gehören zu den ältesten Transportmitteln der Menschheit und sind heute unverzichtbar für den Personen- und Warenverkehr. Die Reportage blickt hinter die Kulissen moderner Fährverbindungen.</desc>
-</programme>
 <programme start="20261209220500 +0000" stop="20261209235000 +0000" channel="welt.de">
 <title>Auf Fangfahrt - Der Hochseetrawler</title>
 <desc>Die "Maartje Theodora" ist das Schwergewicht der deutschen Hochseefischereiflotte. Rund 6.000 Tonnen Frischfisch kann das Schiff verarbeiten und transportieren. In der Fabrik unter Deck wird der Fang direkt sortiert und gefroren.</desc>
@@ -38326,10 +38261,6 @@
 <programme start="20261211080500 +0000" stop="20261211093000 +0000" channel="zdf.de">
 <title>Volle Kanne - Service täglich</title>
 <desc>S102026 E2026121175Die Sendung berichtet über verschiedene Servicethemen. Zusätzlich gibt es Tipps für die grossen und kleinen Herausforderungen des Alltags und es wird ein prominenter Studiogast eingeladen, mit dem ein unterhaltsames Gespräch geführt wird.</desc>
-</programme>
-<programme start="20261209212500 +0000" stop="20261209220500 +0000" channel="zdfinfohd.de">
-<title>Global Brands - Die Macht der Marken</title>
-<desc>S1 E5 — DisneyVon Micky Maus über Marvel bis hin zu Star Wars: Disney ist zu einer mächtigen Weltmarke aufgestiegen. Gezeigt wird, wie der Konzern durch Kinohits, Freizeitparks und Merchandising stetig wächst und warum seine enorme Marktmacht umstritten ist.</desc>
 </programme>
 <programme start="20261209220500 +0000" stop="20261209225000 +0000" channel="zdfinfohd.de">
 <title>Die gefährlichsten Firmen der Welt</title>
