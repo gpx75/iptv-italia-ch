@@ -23,7 +23,7 @@ jobs:
           python3 - <<'PY'
           import gzip, re, copy
           import xml.etree.ElementTree as ET
-          from datetime import datetime, timezone
+          from datetime import datetime, timezone, timedelta
           from collections import Counter
           from pathlib import Path
           playlist = Path('playlist.m3u').read_text()
@@ -80,16 +80,30 @@ jobs:
               node = copy.deepcopy(channels[sid])
               node.set('id',cid)
               root.append(node)
+          now = datetime.now(timezone.utc)
+          horizon = now + timedelta(hours=48)
+          def stamp(p, attr):
+              try:
+                  return datetime.strptime(p.get(attr, ''), '%Y%m%d%H%M%S %z')
+              except ValueError:
+                  return None
           counts = Counter()
           for p in source.findall('programme'):
+              start, stop = stamp(p, 'start'), stamp(p, 'stop')
+              if start is None or stop is None or stop <= now or start >= horizon or stop <= start:
+                  continue
               for cid in reverse.get(p.get('channel'), []):
                   node = copy.deepcopy(p)
                   node.set('channel',cid)
+                  for child in list(node):
+                      if child.tag not in ('title', 'sub-title', 'desc', 'category', 'episode-num'):
+                          node.remove(child)
+                      elif child.tag == 'desc' and child.text and len(child.text) > 500:
+                          child.text = child.text[:497] + '...'
                   root.append(node)
                   counts[cid] += 1
           if sum(counts.values()) <= 100:
               raise ValueError('No usable programme data')
-          now = datetime.now(timezone.utc)
           def future(p):
               try:
                   return datetime.strptime(p.get('stop',''), '%Y%m%d%H%M%S %z') > now
@@ -105,7 +119,9 @@ jobs:
                   raise ValueError('EPG coverage dropped by more than 10%; retaining previous guide')
           print(f'{len(counts)}/{len(ids)} channels with programmes; {sum(counts.values())} programmes')
           print('Unmatched/no programmes:', ', '.join(x for x in ids if not counts[x]))
+          ET.indent(root, space='')
           ET.ElementTree(root).write('epg.xml', encoding='utf-8', xml_declaration=True)
+          print(f'Optimized 48-hour XMLTV: {Path("epg.xml").stat().st_size:,} bytes')
           PY
       - name: Commit EPG only
         run: |
