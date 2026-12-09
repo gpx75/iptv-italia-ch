@@ -77,6 +77,27 @@
 <channel id="rbb.de"><display-name>RBB.ch</display-name><icon src="https://images.open-epg.com/37254.png" /></channel>
 <channel id="onehd.de"><display-name>ARDONE.ch</display-name><icon src="https://images.open-epg.com/27264.png" /></channel>
 <channel id="startv.ch"><display-name>Star TV.ch</display-name><icon src="https://images.open-epg.com/38306.png" /></channel>
+<channel id="bbc1.uk"><display-name>BBC One.ch</display-name><icon src="https://images.open-epg.com/37358.png" /></channel>
+<channel id="bbc2.uk"><display-name>BBC Two.ch</display-name><icon src="https://images.open-epg.com/37178.png" /></channel>
+<channel id="bbc3cbbc.uk"><display-name>BBC Three/CBBC.ch</display-name><icon src="https://images.open-epg.com/37216.png" /></channel>
+<channel id="bbcworld.uk"><display-name>BBC World News.ch</display-name><icon src="https://images.open-epg.com/37811.png" /></channel>
+<channel id="itv.uk"><display-name>ITV1.ch</display-name><icon src="https://images.open-epg.com/38590.png" /></channel>
+<channel id="itv2.uk"><display-name>ITV2.ch</display-name><icon src="https://images.open-epg.com/38782.png" /></channel>
+<channel id="itv3.uk"><display-name>ITV3.ch</display-name><icon src="https://images.open-epg.com/40015.png" /></channel>
+<channel id="itv4.uk"><display-name>ITV4.ch</display-name><icon src="https://images.open-epg.com/39964.png" /></channel>
+<channel id="skynews.uk"><display-name>Sky News International.ch</display-name><icon src="https://images.open-epg.com/39349.png" /></channel>
+<channel id="cnn.uk"><display-name>CNN Int.ch</display-name><icon src="https://images.open-epg.com/40861.png" /></channel>
+<channel id="aljazeera.com"><display-name>Al Jazeera English.ch</display-name><icon src="https://images.open-epg.com/38552.png" /></channel>
+<channel id="CNBC.uk"><display-name>CNBC UK.ch</display-name><icon src="https://images.open-epg.com/38667.png" /></channel>
+<channel id="Bloomberg.uk"><display-name>Bloomberg TV.ch</display-name><icon src="https://images.open-epg.com/38389.png" /></channel>
+<channel id="questtv.com"><display-name>Quest.ch</display-name><icon src="https://images.open-epg.com/39424.png" /></channel>
+<channel id="channel4.uk"><display-name>Channel 4.ch</display-name><icon src="https://images.open-epg.com/38513.png" /></channel>
+<channel id="channel5.uk"><display-name>Channel 5.ch</display-name><icon src="https://images.open-epg.com/37989.png" /></channel>
+<channel id="film4.uk"><display-name>Film 4.ch</display-name><icon src="https://images.open-epg.com/37705.png" /></channel>
+<channel id="more4.uk"><display-name>More 4.ch</display-name><icon src="https://images.open-epg.com/38806.png" /></channel>
+<channel id="foodnetwork.uk"><display-name>Food Network E.ch</display-name><icon src="https://images.open-epg.com/37330.png" /></channel>
+<channel id="nhkworldjapan.jp"><display-name>NHK World.ch</display-name><icon src="https://images.open-epg.com/37289.png" /></channel>
+<channel id="cgtn.cn"><display-name>CGTN.ch</display-name><icon src="https://images.open-epg.com/38948.png" /></channel>
 <channel id="RTS1.ch"><display-name>RTS 1.ch</display-name><icon src="https://images.open-epg.com/38008.png" /></channel>
 <channel id="RTS2.ch"><display-name>RTS 2.ch</display-name><icon src="https://images.open-epg.com/37724.png" /></channel>
 <channel id="TF1.fr"><display-name>TF 1.ch</display-name><icon src="https://images.open-epg.com/37221.png" /></channel>
@@ -136,38 +157,19 @@
 <channel id="maxtv.ch"><display-name>Max TV.ch</display-name><icon src="https://images.open-epg.com/38335.png" /></channel>
 <channel id="tvm3.ch"><display-name>TVM3.ch</display-name><icon src="https://images.open-epg.com/38926.png" /></channel>
 <channel id="tv8montblanc.fr"><display-name>TV8 Mont-Blanc.ch</display-name><icon src="https://images.open-epg.com/38159.png" /></channel>
-<channel id="bbc1.uk"><display-name>BBC One.ch</display-name><icon src="https://images.open-epg.com/37358.png" /></channel>
-<channel id="bbc2.uk"><display-name>BBC Two.ch</display-name><icon src="https://images.open-epg.com/37178.png" /></channel>
-<channel id="bbc3cbbc.uk"><display-name>BBC Three/CBBC.ch</display-name><icon src="https://images.open-epg.com/37216.png" /></channel>
-<channel id="bbcworld.uk"><display-name>BBC World News.ch</display-name><icon src="https://images.open-epg.com/37811.png" /></channel>
-<channel id="itv.uk"><display-name>ITV1.ch</display-name><icon src="https://images.open-epg.com/38590.png" /></channel>
-<channel id="itv2.uk"><display-name>ITV2.ch</display-name><icon src="https://images.open-epg.com/38782.png" /></channel>
-<channel id="itv3.uk"><display-name>ITV3.ch</display-name><icon src="https://images.open-epg.com/40015.png" /></channel>
-<channel id="itv4.uk"><display-name>ITV4.ch</display-name><icon src="https://images.open-epg.com/39964.png" /></channel>
-<channel id="skynews.uk"><display-name>Sky News International.ch</display-name><icon src="https://images.open-epg.com/39349.png" /></channel>
-<channel id="cnn.uk"><display-name>CNN Int.ch</display-name><icon src="https://images.open-epg.com/40861.png" /></channel>
-<channel id="aljazeera.com"><display-name>Al Jazeera English.ch</display-name><icon src="https://images.open-epg.com/38552.png" /></channel>
-<channel id="CNBC.uk"><display-name>CNBC UK.ch</display-name><icon src="https://images.open-epg.com/38667.png" /></channel>
-<channel id="Bloomberg.uk"><display-name>Bloomberg TV.ch</display-name><icon src="https://images.open-epg.com/38389.png" /></channel>
-<channel id="questtv.com"><display-name>Quest.ch</display-name><icon src="https://images.open-epg.com/39424.png" /></channel>
-<channel id="channel4.uk"><display-name>Channel 4.ch</display-name><icon src="https://images.open-epg.com/38513.png" /></channel>
-<channel id="channel5.uk"><display-name>Channel 5.ch</display-name><icon src="https://images.open-epg.com/37989.png" /></channel>
-<channel id="film4.uk"><display-name>Film 4.ch</display-name><icon src="https://images.open-epg.com/37705.png" /></channel>
-<channel id="more4.uk"><display-name>More 4.ch</display-name><icon src="https://images.open-epg.com/38806.png" /></channel>
-<channel id="foodnetwork.uk"><display-name>Food Network E.ch</display-name><icon src="https://images.open-epg.com/37330.png" /></channel>
-<channel id="nhkworldjapan.jp"><display-name>NHK World.ch</display-name><icon src="https://images.open-epg.com/37289.png" /></channel>
-<channel id="cgtn.cn"><display-name>CGTN.ch</display-name><icon src="https://images.open-epg.com/38948.png" /></channel>
 <channel id="rtpi.pt"><display-name>RTP Int.ch</display-name><icon src="https://images.open-epg.com/38717.png" /></channel>
 <channel id="Rederecordinternacional.br"><display-name>Record TV Int.ch</display-name><icon src="https://images.open-epg.com/40043.png" /></channel>
+<channel id="recordnews.br"><display-name>RecordNews.ch</display-name><icon src="https://images.open-epg.com/27460.png" /></channel>
 <channel id="tveinternacional.es"><display-name>TVE Int.ch</display-name><icon src="https://images.open-epg.com/38528.png" /></channel>
 <channel id="canal24horas.es"><display-name>Canal 24 Horas.ch</display-name><icon src="https://images.open-epg.com/37677.png" /></channel>
 <channel id="Aragontv.es"><display-name>Aragón TV Int.ch</display-name><icon src="https://images.open-epg.com/38375.png" /></channel>
 <channel id="canalsur.es"><display-name>Canal Sur Andalucía.ch</display-name><icon src="https://images.open-epg.com/38825.png" /></channel>
-<channel id="recordnews.br"><display-name>RecordNews.ch</display-name><icon src="https://images.open-epg.com/27460.png" /></channel>
+<channel id="ertcosmos.gr"><display-name>ERT World.ch</display-name><icon src="https://images.open-epg.com/14854.png" /></channel>
 <channel id="alarabiya.net"><display-name>Al Arabiya.ch</display-name><icon src="https://images.open-epg.com/38617.png" /></channel>
 <channel id="almaghribia.ma"><display-name>Al Maghribia.ch</display-name><icon src="https://images.open-epg.com/39428.png" /></channel>
 <channel id="almasriyah.eg"><display-name>Al Masriyah.ch</display-name><icon src="https://images.open-epg.com/39314.png" /></channel>
 <channel id="dmsat.rs"><display-name>DM Sat TV.ch</display-name><icon src="https://images.open-epg.com/14836.png" /></channel>
+<channel id="hrt4.hr"><display-name>HRT 4.ch</display-name><icon src="https://images.open-epg.com/38946.png" /></channel>
 <channel id="showturk.tr"><display-name>Show Türk.ch</display-name><icon src="https://images.open-epg.com/39699.png" /></channel>
 <channel id="eurod.tr"><display-name>Euro D.ch</display-name><icon src="https://images.open-epg.com/27338.png" /></channel>
 <channel id="tvppolonia.pl"><display-name>TVP Polonia.ch</display-name><icon src="https://images.open-epg.com/40773.png" /></channel>
@@ -175,8 +177,6 @@
 <channel id="bvn.nl"><display-name>BVN.ch</display-name><icon src="https://images.open-epg.com/27287.png" /></channel>
 <channel id="rtk1.xk"><display-name>RTK 1.ch</display-name><icon src="https://images.open-epg.com/37278.png" /></channel>
 <channel id="cctv4.cn"><display-name>CCTV 4.ch</display-name><icon src="https://images.open-epg.com/39374.png" /></channel>
-<channel id="hrt4.hr"><display-name>HRT 4.ch</display-name><icon src="https://images.open-epg.com/38946.png" /></channel>
-<channel id="ertcosmos.gr"><display-name>ERT World.ch</display-name><icon src="https://images.open-epg.com/14854.png" /></channel>
 <programme start="20261208084500 +0000" stop="20261208091500 +0000" channel="3sat.de"><title>nano</title><desc>S102026 E2026120875Im Mittelpunkt steht die Vermittlung von aktuellen Themen aus den Bereichen Technik, Medizin und Forschung. Darüber hinaus wird der praktische Nutzen der vorgestellten wissenschaftlichen Erkenntnisse für den Alltag beleuchtet.</desc></programme>
 <programme start="20261208091500 +0000" stop="20261208100000 +0000" channel="3sat.de"><title>Eisige Welten - Naturwunder im Nordosten Kanadas</title><desc>Zwischen der Region Montreal, weitreichend bis nach Puvirnituq, wird Französisch gesprochen. Von November bis März werden dort Temperaturen bis zu minus 20 Grad gemessen. Sophie Asselin führt ihre Kanumannschaft in der kältesten Zeit an.</desc></programme>
 <programme start="20261208100000 +0000" stop="20261208104500 +0000" channel="3sat.de"><title>mareTV</title><desc>S102026 E413 — Lieblingsküste: Kanadas Osten - Vom St. Lorenz-Strom bis LabradorBerichtet wird über Geschichten von exotischen Schauplätzen, aussergewöhnlichen Menschen, wenig erforschten Tierarten sowie erstaunlichen Naturphänomenen. Ausserdem werden interessante Forschungsberichte über die Tiefsee geteilt.</desc></programme>
