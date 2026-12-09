@@ -1,6 +1,7 @@
-#EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/gpx75/iptv-italia-ch/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/gpx75/iptv-italia-ch/main/epg.xml"
 #EXTREM netplus.ch tv over the top mpeg dash Dynamic Adaptive Streaming over HTTP player available in Switzerland unrelated to your internet provider and tv operator but could be geoblocked and scrambled if not real customer of netplus.ch
 #EXTREM strictly private home use without business piracy and need official aknowledge of owners and paid due if you make business and win money with it.
+#EXTREM Additional channels from iptv-ch/iptv-ch.github.io webtv.m3u and redgemedia.m3u; availability and rights remain subject to providers.
 #EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://picserve.netplus.ch/channels/rai1.png" group-title="Italiano" tvg-chno="1",Rai 1 HD
 https://viamotionhsi.netplus.ch/live/eds/rai1/browser-dash/rai1.mpd
 #EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://picserve.netplus.ch/channels/rai2.png" group-title="Italiano" tvg-chno="2",Rai 2 HD
@@ -25,20 +26,58 @@ https://viamotionhsi.netplus.ch/live/eds/rsila2hd/browser-dash/rsila2hd.mpd
 https://viamotionhsi.netplus.ch/live/eds/la7d/browser-dash/la7d.mpd
 #EXTINF:-1 tvg-id="la5.it" tvg-logo="https://picserve.netplus.ch/channels/la5.png" group-title="Italiano" tvg-chno="30",LA5 HD
 https://viamotionhsi.netplus.ch/live/eds/la5/browser-dash/la5.mpd
+#EXTINF:-1 tvg-id="rtl1025.it" tvg-logo="https://static.epg.best/it/rtl1025.it.png" tvg-country="IT" tvg-language="italia" group-title="Italiano" tvg-chno="36",RTL102.5 HD
+https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8
 #EXTINF:-1 tvg-id="raigulp.it" tvg-logo="https://picserve.netplus.ch/channels/raigulp.png" group-title="Italiano" tvg-chno="42",Rai Gulp HD
 https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-dash/raigulp.mpd
+#EXTINF:-1 tvg-id="raiyoyo.it" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rai_Yoyo_-_Logo_2017.svg/250px-Rai_Yoyo_-_Logo_2017.svg.png" tvg-country="IT" tvg-language="italian" group-title="Italiano" tvg-chno="43",Rai Yoyo
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rainews24.it" tvg-logo="https://picserve.netplus.ch/channels/rainews.png" group-title="Italiano" tvg-chno="48",Rai News24 HD
 https://viamotionhsi.netplus.ch/live/eds/rainews/browser-dash/rainews.mpd
+#EXTINF:-1 tvg-id="tgcom24.it" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Mediaset_TG_Com24_296fc48738.png" tvg-country="IT" tvg-language="italian" group-title="Italiano" tvg-chno="51",TGCOM24 HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="dmax.it" tvg-logo="https://picserve.netplus.ch/channels/dmaxitalia.png" group-title="Italiano" tvg-chno="52",DMAX Italia HD
 https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-dash/dmaxitalia.mpd
 #EXTINF:-1 tvg-id="raistoria.it" tvg-logo="https://picserve.netplus.ch/channels/raistoria.png" group-title="Italiano" tvg-chno="54",Rai Storia FHD
 https://viamotionhsi.netplus.ch/live/eds/raistoria/browser-dash/raistoria.mpd
+#EXTINF:-1 tvg-id="mediasetextra.it" group-title="Italiano" tvg-chno="55",Mediaset_EXTRA
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="raiscuola.it" tvg-logo="https://picserve.netplus.ch/channels/raiscuola.png" group-title="Italiano" tvg-chno="57",Italiana HD
 https://viamotionhsi.netplus.ch/live/eds/raiscuola/browser-dash/raiscuola.mpd
 #EXTINF:-1 tvg-id="Raisport1.it" tvg-logo="https://picserve.netplus.ch/channels/raisport1.png" group-title="Italiano" tvg-chno="58",Rai Sport HD
 https://viamotionhsi.netplus.ch/live/eds/raisport1/browser-dash/raisport1.mpd
+#EXTINF:-1 tvg-id="sportitalia.it" tvg-logo="https://static.epg.best/it/sportitalia.it.png" tvg-country="IT" tvg-language="italia" group-title="Italiano" tvg-chno="60",Sportitalia HD
+https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8
+#EXTINF:-1 tvg-id="deejaytv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano" tvg-chno="69",Deejay TV HD
+https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8
+#EXTINF:-1 tvg-id="radioitalia.it" tvg-logo="https://picserve.netplus.ch/channels/radioitalia.png" tvg-country="IT" tvg-language="italian" group-title="Italiano" tvg-chno="70",Radio Italia tv
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="radiofrecciatv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano" tvg-chno="258",RADIO FRECCIA TV HD
+https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8
 #EXTINF:-1 tvg-id="VideoItalia.it" tvg-logo="https://picserve.netplus.ch/channels/videoitalia.png" group-title="Italiano",VIDEO ITALIA HD
 https://viamotionhsi.netplus.ch/live/eds/videoitalia/browser-dash/videoitalia.mpd
+#EXTINF:-1 tvg-id="teleticino.ch" tvg-logo="https://www.teleticino.ch/corporate/Teleticino.svg" tvg-country="CH" tvg-language="Italian" group-title="Italiano",teletecino HD
+https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
+#EXTINF:-1 tvg-id="reggiotv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano",Reggio TV HD
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
+#EXTINF:-1 tvg-id="trentinotv.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano",TRENTINO TV HD
+https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="telenord.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano",TELENORD
+https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
+#EXTINF:-1 tvg-id="kisskiss.it" tvg-logo="" tvg-country="IT" tvg-language="italian" group-title="Italiano",KISS KISS HD
+https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
+#EXTINF:-1 tvg-id="radioitalialive.it" tvg-logo="https://www.radioitalia.it/images/logo-radioitalia-200.png" tvg-country="IT" tvg-language="italia" group-title="Italiano",Radio Italia live
+https://radioitalialive.akamaized.net/hls/live/2124228/radioitalialive/stream03/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="classtvmoda.it" tvg-logo="https://static.epg.best/it/classtvmoda.it.png" tvg-country="IT" tvg-language="italia" group-title="Italiano",ClassTV MODA IT HD
+https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8
+#EXTINF:-1 tvg-id="automoto.it" tvg-logo="https://static.epg.best/it/automoto.it.png" tvg-country="IT" tvg-language="italia" group-title="Italiano",AUTOMOTO IT
+https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8
+#EXTINF:-1 tvg-id="euronews.it" tvg-logo="https://static.epg.best/it/euronews.it.png" tvg-country="IT" tvg-language="italia" group-title="Italiano",euronews. it HD
+https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+#EXTINF:-1 tvg-id="classcnbc.it" tvg-logo="https://classcnbc.it/" tvg-country="IT" tvg-language="italia" group-title="Italiano",Class CNBC IT HD
+https://d1t2v0gs1xcf0l.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y3ddf6plueqkw/d1f46cc7-20fb-49fa-8357-925d31c9eeeb/0.m3u8
+#EXTINF:-1 tvg-id="vatican.va" tvg-logo="" tvg-country="VA" tvg-language="italian" group-title="Italiano",Vatican media Europa
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="SRF1.ch" tvg-logo="https://picserve.netplus.ch/channels/srf1.png" group-title="Deutsch",SRF1 FHD
 https://viamotionhsi.netplus.ch/live/eds/srf1hd/browser-dash/srf1hd.mpd
 #EXTINF:-1 tvg-id="SRF2.ch" tvg-logo="https://picserve.netplus.ch/channels/srf2.png" group-title="Deutsch",SRF2 FHD
