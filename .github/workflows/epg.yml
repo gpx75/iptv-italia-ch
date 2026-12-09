@@ -86,7 +86,22 @@ jobs:
                   node.set('channel',cid)
                   root.append(node)
                   counts[cid] += 1
-          assert sum(counts.values()) > 100, 'No usable programme data'
+          if sum(counts.values()) <= 100:
+              raise ValueError('No usable programme data')
+          now = datetime.now(timezone.utc)
+          def future(p):
+              try:
+                  return datetime.strptime(p.get('stop',''), '%Y%m%d%H%M%S %z') > now
+              except ValueError:
+                  return False
+          fresh = Counter(p.get('channel') for p in root.findall('programme') if future(p))
+          if not fresh:
+              raise ValueError('Guide is expired')
+          previous = Path('epg.xml')
+          if previous.exists():
+              previous_ids = {p.get('channel') for p in ET.parse(previous).getroot().findall('programme')}
+              if len(fresh) < 0.9 * len(previous_ids.intersection(ids)):
+                  raise ValueError('EPG coverage dropped by more than 10%; retaining previous guide')
           print(f'{len(counts)}/{len(ids)} channels with programmes; {sum(counts.values())} programmes')
           print('Unmatched/no programmes:', ', '.join(x for x in ids if not counts[x]))
           ET.ElementTree(root).write('epg.xml', encoding='utf-8', xml_declaration=True)
